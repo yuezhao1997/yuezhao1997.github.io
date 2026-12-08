@@ -10,7 +10,7 @@ author_profile: true
 Preprint 
 -----------
 
-[13] A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation, 2026. <br>
+[13] A Lifting-Projection Framework for Learning and Simulating Generalized Collision Operators, 2026. <br>
      with _Kun Huang_, _Yingda Cheng_ and _Huan Lei_. <br>
      Preprint.
 
