@@ -52,6 +52,8 @@ author_profile: true
 
 ## Conference and Workshop Participation
 
+* **CHARMNET Meeting**, Georgia Tech, Atlanta, GA, December 2026
+
 * **CHARMNET Meeting**, Virginia Tech, Blacksburg, VA, December 2024
 
 * **Forum on Mathematics and Industrial Innovations**, Shanghai Science Hall, March 2020 <!-- Shanghai -->
