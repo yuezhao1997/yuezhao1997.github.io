@@ -10,9 +10,13 @@ author_profile: true
 Preprint 
 -----------
 
-[12] A scalable fast particle method for the Landau collision operator, 2026. <br>
+[13] A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation, 2026. <br>
+     with _Kun Huang_, _Yingda Cheng_ and _Huan Lei_. <br>
+     Preprint.
+
+[12] A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation, 2026. <br>
      with _Shilin Dou_ and _Huan Lei_. <br>
-     preprint
+     Arxiv: [arXiv:2612.09342](https://arxiv.org/pdf/2612.09342).
 
 [11] Learning a general class of admissible multi-species collision operators from molecular dynamics, 2026. <br>
      with _Andrew J. Christlieb_ and _Huan Lei_. <br>
